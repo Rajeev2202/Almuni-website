@@ -1,0 +1,156 @@
+#home{
+    font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+    font-weight: normal;
+    font-size: 1.3rem;
+    color: #333;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: url('../images/imagebg.webp'); /* Corrected path to your image */
+    background-size: cover; /* Cover the entire body */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Do not repeat the image */
+}
+
+header {
+    background-color: #fff;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+}
+
+.contact span {
+    margin-right: 10px;
+    color: #333;
+}
+
+.contact a img {
+    height: 24px;
+    margin-left: 10px;
+}
+
+.main-nav {
+    background-color: #333;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav ul li {
+    margin: 0 15px;
+}
+
+.main-nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 0;
+    display: block;
+}
+
+.main-nav ul li a:hover {
+    color: #ff6600;
+}
+
+/* footer css */
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.row-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.column {
+    flex: 1;
+    min-width: 150px;
+    margin: 10px;
+}
+
+.footer-section {
+    margin-bottom: 20px;
+}
+
+.footer-section-header {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #F78222;
+    text-decoration: none;
+}
+
+.footer-section a {
+    display: block;
+    color: #e8ebec;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-section a:hover {
+    color: #ff6600;
+}
+
+#footer_bottom {
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 1.1rem;
+    background-color: #222;
+}
+
+#footer_bottom_college {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#footer_bottom_college img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+#powered-by-almabase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#powered-by-almabase img {
+    height: 30px;
+    margin-left: 5px;
+}
+
+a {
+    color: #F78222;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #F78222;
+}
+
